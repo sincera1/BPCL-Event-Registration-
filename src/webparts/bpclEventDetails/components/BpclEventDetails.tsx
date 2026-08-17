@@ -742,7 +742,7 @@ const handleCopyEventLink = async (): Promise<void> => {
  
                   <h5>Registered successfully!</h5>
  
-                  <p>Participant ID : #BPCLEVENT001</p>
+                  {/* <p>Participant ID : #BPCLEVENT001</p> */}
  
                   <div className={styles.successDivider}/>
  
