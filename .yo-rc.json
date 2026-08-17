@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.2",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "bpcl-event-details",
+    "libraryId": "bee43479-6979-44b4-8b5d-2f18bcab3b23",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "BPCL-EventDetails",
+    "solutionShortDescription": "BPCL-EventDetails description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

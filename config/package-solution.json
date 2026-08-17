@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "bpcl-eventRegistration-details-client-side-solution",
+    "id": "bee43479-6979-44b4-8b5d-2f18bcab3b23",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "BPCL-EventRegistration-Details description"
+      },
+      "longDescription": {
+        "default": "BPCL-EventDetails description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "bpcl-eventRegistration-details Feature",
+        "description": "The feature that activates elements of the bpcl-event-details solution.",
+        "id": "af732ce6-85f9-4629-8e0a-f1df23d969e3",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/bpcl-eventRegistration-details.sppkg"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "bpcl-event-details-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/bpclEventDetails/BpclEventDetailsWebPart.js",
+          "manifest": "./src/webparts/bpclEventDetails/BpclEventDetailsWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "BpclEventDetailsWebPartStrings": "lib/webparts/bpclEventDetails/loc/{locale}.js",
+    "ControlStrings": "node_modules/@pnp/spfx-controls-react/lib/loc/{locale}.js"
+  }
+}
