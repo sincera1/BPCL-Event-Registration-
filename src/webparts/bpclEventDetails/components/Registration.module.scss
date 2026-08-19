@@ -110,7 +110,7 @@
   color: #ff2828;
   margin-top: 5px;
   font-weight: 400;
-  font-size: 9px;
+  font-size: 11px;
   line-height: 100%;
   letter-spacing: 0%;
 }
@@ -342,3 +342,86 @@
   width: 100%;
   height: 400px;
 }
+
+/***** people picker *****/
+.customPeoplePicker {
+  width: 100%;
+
+  // PeoplePicker outer input area
+  :global(.ms-BasePicker-text) {
+    min-height: 42px;
+    padding: 4px 8px;
+    border: 1px solid #e4e4e4;
+    border-radius: 6px;
+    background-color: #fff;
+    box-sizing: border-box;
+  }
+
+  :global(.ms-BasePicker-text:hover) {
+    border-color: #b3b3b3;
+  }
+
+  // :global(.ms-BasePicker-text:focus-within) {
+  //   border-color: #0078d4;
+  //   box-shadow: 0 0 0 1px #0078d4;
+  // }
+  :global(.ms-BasePicker-text:focus-within) {
+    border-color: #e4e4e4;
+    box-shadow: none;
+  }
+
+  // Selected user pill
+  :global(.ms-PickerPersona-container) {
+    display: inline-flex;
+    align-items: center;
+    height: 34px;
+    margin: 2px 5px 2px 0;
+    padding: 0 5px 0 12px;
+
+    background-color: #fff;
+    border: 1px solid #d9d9d9;
+    border-radius: 18px;
+    box-sizing: border-box;
+  }
+
+  // Selected user name
+  :global(.ms-PickerPersona-primaryText) {
+    color: #003180;
+    font-size: 16px;
+    font-weight: 400;
+    margin-right: 8px;
+  }
+
+  // Remove X button
+  :global(.ms-PickerItem-removeButton) {
+    width: 22px;
+    height: 22px;
+    min-width: 22px;
+    padding: 0;
+    margin: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #ff2828;
+    border-radius: 50%;
+    background-color: #fff;
+    color: #ff2828;
+  }
+
+  :global(.ms-PickerItem-removeButton:hover) {
+    background-color: #fff0f0;
+    color: #d00000;
+  }
+
+  // Hide profile picture
+  :global(.ms-PickerPersona-imageArea) {
+    display: none;
+  }
+
+  // Search input
+  :global(.ms-BasePicker-input) {
+    font-size: 14px;
+  }
+} /***** End people picker *****/
